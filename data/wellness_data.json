@@ -1,0 +1,56 @@
+{
+  "moods": [
+    {
+      "id": 1,
+      "date": "2026-03-08",
+      "time": "13:00",
+      "score": 5,
+      "emoji": "\ud83d\ude42",
+      "note": "",
+      "tags": [
+        "Sleep"
+      ]
+    },
+    {
+      "id": 2,
+      "date": "2026-03-08",
+      "time": "13:02",
+      "score": 6,
+      "emoji": "\ud83d\ude22",
+      "note": "",
+      "tags": [
+        "Exercise"
+      ]
+    },
+    {
+      "id": 3,
+      "date": "2026-03-12",
+      "time": "12:05",
+      "score": 7,
+      "emoji": "\ud83d\ude42",
+      "note": "",
+      "tags": []
+    },
+    {
+      "id": 4,
+      "date": "2026-03-12",
+      "time": "12:06",
+      "score": 7,
+      "emoji": "\ud83d\ude42",
+      "note": "",
+      "tags": []
+    }
+  ],
+  "journals": [],
+  "progress": [
+    {
+      "date": "2026-03-12",
+      "water_glasses": 6,
+      "sleep_hours": 7.0,
+      "exercise": false,
+      "meditation": false,
+      "gratitude": "",
+      "wellness_score": 49
+    }
+  ]
+}
